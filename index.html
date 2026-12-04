@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LooBoo – custom PDF test</title><style>body { margin: 0; font-family: system-ui, Arial, sans-serif; }
+.bar { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; padding: 10px 16px; background: #dc3644; color: #fff; font-size: 13px; }
+.bar small { margin-left: auto; opacity: .8; }
+mmq-embed { display: block; height: calc(100vh - 44px); min-height: 650px; }
+</style></head><body><div class="bar">
+  <strong>LooBoo – custom PDF test</strong>
+  <span>1. Choose a layout (or build your own) &nbsp;2. Click the PDF icon in the toolbar &nbsp;3. The PDF downloads</span>
+  <small id="ver"></small>
+</div>
+<mmq-embed short-code="KWL67Y" template="test"></mmq-embed>
+<script src="https://cdn.mimeeq.com/read_models/embed/app-embed.js" async></script>
+<script>// shows which PDF script version the test template is running (handy when checking an update)
+var n = 0, t = setInterval(function () {
+  var v = window.mimeeqApp && window.mimeeqApp.myPdfVersion;
+  if (v) document.getElementById('ver').textContent = 'PDF script ' + v;
+  if (v || ++n > 60) clearInterval(t);
+}, 1000);
+</script></body></html>
